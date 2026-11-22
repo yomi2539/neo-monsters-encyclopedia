@@ -1,0 +1,7 @@
+/node_modules/
+/.wrangler/
+/build/
+/.idea/
+/.kotlin/
+/.gradle/
+/.dev.vars
